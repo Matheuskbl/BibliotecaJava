@@ -45,7 +45,7 @@ src/
 
 Clone este repositório:
 
-git clone https://github.com/seu-usuario/BibliotecaJava.git
+git clone https://github.com/Matheuskbl/BibliotecaJava.git
 
 
 Compile os arquivos .java:
